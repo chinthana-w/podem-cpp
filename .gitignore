@@ -1,69 +1,32 @@
-# Prerequisites
-*.d
+# Compiled program (repo root). The name matches the usage string in src/main.c.
+/project
 
-# Compiled Object files
-*.slo
-*.lo
+# Object files and dependency files
 *.o
 *.obj
+*.d
 
-# Precompiled Headers
-*.gch
-*.pch
+# Generated reports. *.res is a ReScript extension; keeping these out of the
+# tree is what lets GitHub classify the repository as C.
+data/out/*
+!data/out/.gitkeep
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
+# Other build products
 *.exe
 *.out
-*.app
+*.a
+*.so
+*.dylib
 
-# Build directories
-build/
-Build/
-build-*/
-
-# CMake generated files
+# CMake build trees, if someone generates one. The hand-written Makefile
+# at the repository root is source and is not ignored.
+/build/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
-install_manifest.txt
 compile_commands.json
 
-# Temporary files
-*.tmp
-*.log
-*.bak
+# Editor and OS junk
 *.swp
-
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+*~
+.DS_Store
