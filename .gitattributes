@@ -1,0 +1,14 @@
+# ISCAS netlists are third-party benchmark data and dwarf the C sources.
+# Mark them vendored so a heuristic match cannot take over the language bar.
+data/isc/** linguist-vendored
+*.isc linguist-vendored
+
+# Reports written by ./project. *.res is also the ReScript extension, which
+# is why the language bar showed ReScript while these files were committed.
+data/out/** linguist-generated
+*.res linguist-generated
+*.pattern linguist-generated
+*.podem linguist-generated
+
+# The compiled executable has no extension.
+/project linguist-generated
